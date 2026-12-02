@@ -8,6 +8,7 @@
 - **[OpenZeppelin MCP](https://mcp.openzeppelin.com/)**: MCP servers that give AI tools access to the OpenZeppelin contract libraries · [Code](https://github.com/OpenZeppelin/openzeppelin-mcp)
 - **[CriptoNuvis Collection](https://opensea.io/collection/criptonuvis-27269542)**: a gift for the wedding of my friends that is an NFT collection for the guests · [Code](https://github.com/GianfrancoBazzani/cripto-nuvis-collection)
 - **[Hydra Browsers](https://github.com/GianfrancoBazzani/hydra-browsers)**: isolated Chromium sessions for AI agents with a live view and MCP.
+- **[Examinatooooor](https://github.com/GianfrancoBazzani/examinatoOoOr)**: an AI native exam app for students, with an MCP server for agents.
 
 ## 📓 Notes
 
